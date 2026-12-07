@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educação - Estante Aberta</title>
+    
+    <!-- Biblioteca de Ícones (Phosphor Icons) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Link para o SEU arquivo CSS -->
+    <link rel="stylesheet" href="estiloEstante.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="main-header">
+        <a href="index.html" class="logo-container">
+            <img src="logo.png" alt="Logo Estante Aberta" class="custom-logo" style="height: 40px; width: auto;">
+            <div class="logo-text">
+                <h1>Estante Aberta</h1>
+                <span>Livros para todos</span>
+            </div>
+        </a>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="sobre.html">Sobre e contato</a></li>
+                
+            </ul>
+        </nav>
+
+        <div class="user-actions">
+            <div class="search-bar-mini">
+                <i class="ph ph-magnifying-glass"></i>
+                <input type="text" placeholder="Buscar livros...">
+            </div>
+            <div class="auth-buttons">
+                <a href="entrar.html" class="btn-login"><i class="ph ph-user"></i> Entrar</a>
+                <a href="cadastrar.html" class="btn-register">Cadastrar</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="highlights-section" style="padding-top: 4rem;">
+            
+            <div class="section-header">
+                <div>
+                    <a href="index.html" style="color: #666; font-size: 0.9rem; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+                        <i class="ph ph-arrow-left"></i> Voltar para o Início
+                    </a>
+                    <h2>Categoria: Educação</h2>
+                </div>
+                <div class="search-bar-mini" style="background: rgba(0,0,0,0.05); border: 1px solid rgba(0,0,0,0.1);">
+                    <i class="ph ph-magnifying-glass" style="color: #666;"></i>
+                    <input type="text" placeholder="Buscar em educação..." style="color: #333;">
+                </div>
+            </div>
+
+            <div class="books-grid">
+                
+                <!-- Livro 1 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <a href="paginaEdu.html"> 
+                            <img src="imagens/CapaDoLivroArevolucaodosbichos .jpg" alt="Capa Do Livro A Revolução dos Bichos" onerror="this.src='https://placehold.co/200x300/1d3354/FFF?text=Revolucao+dos+Bichos'"> 
+                        </a>
+                    </div>
+                    <div class="book-details">
+                        <h3>A Revolução dos Bichos</h3>
+                        <p class="author">George Orwell</p>
+                        <div class="book-bottom">
+                            <span class="tag">Clássico</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 2 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroARepublica.jpg" alt="Capa Do Livro A República" onerror="this.src='https://placehold.co/200x300/1d3354/FFF?text=A+Republica'">
+                    </div>
+                    <div class="book-details">
+                        <h3>A República</h3>
+                        <p class="author">Platão</p>
+                        <div class="book-bottom">
+                            <span class="tag">Filosofia</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 3 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroOcuponfalso (1).jpg" alt="Capa Do Livro O Cupom Falso" onerror="this.src='https://placehold.co/200x300/1d3354/FFF?text=O+Cupom+Falso'">
+                    </div>
+                    <div class="book-details">
+                        <h3>O Cupom Falso</h3>
+                        <p class="author">Liev Tolstói</p>
+                        <div class="book-bottom">
+                            <span class="tag">Clássico</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 4 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroAsabedoriadopadreBrown.jpg" alt="Capa Do Livro A Sabedoria do Padre Brown" onerror="this.src='https://placehold.co/200x300/1d3354/FFF?text=Padre+Brown'">
+                    </div>
+                    <div class="book-details">
+                        <h3>A Sabedoria do Padre Brown</h3>
+                        <p class="author">G. K. Chesterton</p>
+                        <div class="book-bottom">
+                            <span class="tag">Clássico</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 5 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroFundamentaçãodaMetafísicadosCostumesediçãocomentada.jpg" alt="Capa Do Livro Fundamentação da Metafísica dos Costumes" onerror="this.src='https://placehold.co/200x300/1d3354/FFF?text=Kant'">
+                    </div>
+                    <div class="book-details">
+                        <h3>Fundamentação da Metafísica dos Costumes (Edição Comentada)</h3>
+                        <p class="author">Immanuel Kant</p>
+                        <div class="book-bottom">
+                            <span class="tag">Tratado Filosófico</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 6 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroSobreoFundamentodaMoral_ediçãocomentada.jpg" alt="Capa Do Livro Sobre o Fundamento da Moral" onerror="this.src='https://placehold.co/200x300/1d3354/FFF?text=Schopenhauer'">
+                    </div>
+                    <div class="book-details">
+                        <h3>Sobre o Fundamento da Moral (Edição Comentada)</h3>
+                        <p class="author">Arthur Schopenhauer</p>
+                        <div class="book-bottom">
+                            <span class="tag">Tratado Filosófico</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 7 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroOmundocomovontadeerepresentação.jpg" alt="Capa Do Livro O Mundo como Vontade e Representação" onerror="this.src='https://placehold.co/200x300/1d3354/FFF?text=Schopenhauer'">
+                    </div>
+                    <div class="book-details">
+                        <h3>O Mundo como Vontade e Representação</h3>
+                        <p class="author">Arthur Schopenhauer</p>
+                        <div class="book-bottom">
+                            <span class="tag">Tratado Filosófico</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 8 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroCríticadaRazãoPura_ediçãocomentada.jpg" alt="Capa Do Livro Crítica da Razão Pura" onerror="this.src='https://placehold.co/200x300/1d3354/FFF?text=Critica+da+Razao+Pura'">
+                    </div>
+                    <div class="book-details">
+                        <h3>Crítica da Razão Pura (Edição Comentada)</h3>
+                        <p class="author">Immanuel Kant</p>
+                        <div class="book-bottom">
+                            <span class="tag">Tratado Filosófico</span>
+                        </div>
+                    </div>
+                </article>
+                     
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="logo-container">
+                <img src="logo.png" alt="Logo Estante Aberta" class="custom-logo" style="height: 40px; width: auto;">
+                <div class="logo-text">
+                    <h1>Estante Aberta</h1>
+                    <span>Livros para todos</span>
+                </div>
+            </div>
+            <div class="footer-slogan">
+                <p>A leitura transforma realidades.</p>
+            </div>
+            <div class="footer-links">
+                <nav class="footer-nav">
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="sobre.html">Sobre e contato</a></li>
+                        
+                    </ul>
+                </nav>
+                <div class="social-icons">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="https://wa.me/5511989551464?text=Ol%C3%A1%21%20Vim%20pelo%20site%20Estante%20Aberta%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20projeto." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

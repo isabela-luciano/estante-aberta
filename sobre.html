@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre e Contato - Estante Aberta</title>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="estiloEstante.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <a href="index.html" class="logo-container">
+            <img src="logo.png" alt="Logo Estante Aberta" class="custom-logo" style="height: 40px; width: auto;">
+            <div class="logo-text">
+                <h1>Estante Aberta</h1>
+                <span>Livros para todos</span>
+            </div>
+        </a>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="sobre.html">Sobre e contato</a></li>
+                
+            </ul>
+        </nav>
+
+        <div class="user-actions">
+            <div class="search-bar-mini">
+                <i class="ph ph-magnifying-glass"></i>
+                <input type="text" placeholder="Buscar livros...">
+            </div>
+            <div class="auth-buttons">
+                <a href="entrar.html" class="btn-login"><i class="ph ph-user"></i> Entrar</a>
+                <a href="cadastrar.html" class="btn-register">Cadastrar</a>
+            </div>
+        </div>
+    </header>
+
+    <main style="max-width: 900px; margin: 0 auto; padding: 4rem 1.5rem;">
+        <section style="margin-bottom: 4rem;">
+            <h2 style="font-size: 2rem; margin-bottom: 1rem;">Sobre o Estante Aberta</h2>
+            <p style="line-height: 1.7; margin-bottom: 1rem;">
+                O <strong>Estante Aberta</strong> é um projeto de biblioteca digital criado com o propósito de democratizar o acesso à leitura e ao conhecimento. Reunimos obras em domínio público e materiais educativos gratuitos nas áreas de Literatura, Educação, Artes e Cultura, e Ciências e Tecnologia.
+            </p>
+            <p style="line-height: 1.7;">
+                Todos os livros disponíveis em nosso acervo respeitam os direitos autorais vigentes, garantindo downloads livres, seguros e acessíveis em qualquer dispositivo.
+            </p>
+        </section>
+
+        <section id="contato" style="background: rgba(0,0,0,0.03); padding: 2.5rem; border-radius: 12px; border: 1px solid rgba(0,0,0,0.08);">
+            <h2 style="font-size: 1.75rem; margin-bottom: 0.5rem;">Entre em Contato</h2>
+            <p style="margin-bottom: 1.5rem; color: #555;">Tem sugestões de obras em domínio público, dúvidas ou encontrou algum problema? Envie uma mensagem.</p>
+
+            <form action="mailto:contato@estanteaberta.com.br" method="post" enctype="text/plain" style="display: flex; flex-direction: column; gap: 1rem;">
+                <label style="display: flex; flex-direction: column; gap: 0.4rem; font-weight: 600;">
+                    Nome
+                    <input type="text" name="nome" required placeholder="Seu nome" style="padding: 0.75rem; border-radius: 8px; border: 1px solid #ccc;">
+                </label>
+
+                <label style="display: flex; flex-direction: column; gap: 0.4rem; font-weight: 600;">
+                    E-mail
+                    <input type="email" name="email" required placeholder="seuemail@exemplo.com" style="padding: 0.75rem; border-radius: 8px; border: 1px solid #ccc;">
+                </label>
+
+                <label style="display: flex; flex-direction: column; gap: 0.4rem; font-weight: 600;">
+                    Mensagem
+                    <textarea name="mensagem" rows="5" required placeholder="Escreva sua mensagem aqui..." style="padding: 0.75rem; border-radius: 8px; border: 1px solid #ccc;"></textarea>
+                </label>
+
+                <button type="submit" class="btn-search" style="align-self: flex-start; padding: 0.85rem 2rem; cursor: pointer;">Enviar Mensagem</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="logo-container">
+                <img src="logo.png" alt="Logo Estante Aberta" class="custom-logo" style="height: 40px; width: auto;">
+                <div class="logo-text">
+                    <h1>Estante Aberta</h1>
+                    <span>Livros para todos</span>
+                </div>
+            </div>
+            <div class="footer-slogan">
+                <p>A leitura transforma realidades.</p>
+            </div>
+            <div class="footer-links">
+                <nav class="footer-nav">
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="sobre.html">Sobre e contato</a></li>
+                        
+                    </ul>
+                </nav>
+                <div class="social-icons">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="https://wa.me/5511989551464?text=Ol%C3%A1%21%20Vim%20pelo%20site%20Estante%20Aberta%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20projeto." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

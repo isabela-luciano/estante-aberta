@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iracema - Estante Aberta</title>
+
+    <!-- Biblioteca de Ícones (Phosphor Icons) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Link para o seu arquivo CSS principal -->
+    <link rel="stylesheet" href="estiloEstante.css">
+</head>
+<body>
+
+    <!-- HEADER PADRÃO DO ESTANTE ABERTA -->
+    <header class="main-header">
+        <a href="index.html" class="logo-container">
+            <img src="logo.png" alt="Logo Estante Aberta" class="custom-logo" style="height: 40px; width: auto;" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+            <i class="ph ph-book-open" style="display: none;"></i>
+            <div class="logo-text">
+                <h1>Estante Aberta</h1>
+                <span>Livros para todos</span>
+            </div>
+        </a>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="sobre.html">Sobre e contato</a></li>
+                
+            </ul>
+        </nav>
+
+        <div class="user-actions">
+            <div class="search-bar-mini">
+                <i class="ph ph-magnifying-glass"></i>
+                <input type="text" placeholder="Buscar livros...">
+            </div>
+            <div class="auth-buttons">
+                <a href="entrar.html" class="btn-login"><i class="ph ph-user"></i> Entrar</a>
+                <a href="cadastrar.html" class="btn-register">Cadastrar</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL DA PÁGINA DO LIVRO -->
+    <main>
+        <section class="book-page-section">
+            
+            <!-- Caminho de navegação (Voltar) -->
+            <nav class="breadcrumb-bar" aria-label="Navegação estrutural">
+                <a href="index.html"><i class="ph ph-house"></i> Início</a>
+                <span>/</span>
+                <a href="literatura.html">Literatura</a>
+                <span>/</span>
+                <span>Iracema</span>
+            </nav>
+
+            <!-- Grade Principal (3 colunas: Capa | Detalhes | Botões de Ação) -->
+            <div class="book-detail-layout">
+
+                <!-- COLUNA 1: CAPA DO LIVRO E ETIQUETAS -->
+                <div class="book-cover-column">
+                    <div class="book-cover-frame">
+                        <img 
+                            src="imagens/CapaDoLivroIracema.jpg" 
+                            alt="Capa Do Livro Iracema"
+                            onerror="this.src='https://placehold.co/400x600/1d3354/f3ece1?text=Iracema'"
+                        >
+                        <span class="format-badge">eBook [PDF]</span>
+                    </div>
+
+                    <div class="book-tags-list">
+                        <a href="literatura.html" class="book-pill-tag">Domínio Público</a>
+                        <a href="literatura.html" class="book-pill-tag">Romance Indianista</a>
+                        <a href="literatura.html" class="book-pill-tag">Clássico</a>
+                    </div>
+                </div>
+
+                <!-- COLUNA 2: INFORMAÇÕES, SINOPSE E FICHA TÉCNICA -->
+                <div class="book-info-column">
+                    <span class="book-category-label">Literatura Brasileira</span>
+                    <h2 class="book-main-title">Iracema</h2>
+
+                    <p class="book-meta-line">
+                        por <strong>José de Alencar</strong> (Autor)  |  
+                        Formato: <strong>eBook (PDF)</strong>  |  
+                        Publicado em: <strong>26 de set de 1865</strong>  |  
+                        Funciona em: Android / Kindle / Kobo / Windows / iOS
+                    </p>
+
+                    <div class="book-rating-row">
+                        <div class="stars-group">
+                            <div class="stars-icons" aria-label="Avaliação 4.5 de 5 estrelas">
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star"></i>
+                                <i class="ph-fill ph-star-half"></i>
+                            </div>
+                            <span><strong>4.5/5</strong> (578 votos)</span>
+                        </div>
+                        <button type="button" class="faq-link" id="btnFaq">
+                            Ver todas as perguntas frequentes
+                        </button>
+                    </div>
+
+                    <!-- Sinopse -->
+                    <div class="synopsis-block">
+                        <h3 class="synopsis-title">Sobre a obra</h3>
+                        
+                        <div class="synopsis-text-wrapper collapsed" id="synopsisWrapper">
+                            <p>
+                                Iracema, de José de Alencar, publicado originalmente em 1865, conta a história de amor entre Iracema, uma jovem indígena tabajara, e Martim, um guerreiro português. A narrativa aborda o encontro entre diferentes culturas, os conflitos entre povos indígenas e a chegada dos portugueses ao Brasil, além de retratar as paisagens e a cultura do Ceará. Considerada uma das principais obras do Romantismo brasileiro, mistura romance, história e poesia. Esta edição apresenta o texto em português brasileiro atual, acompanhado de notas e explicações sobre palavras indígenas, costumes e acontecimentos históricos, facilitando a compreensão da obra sem perder sua essência original.
+                            </p>
+                        </div>
+
+                        <div class="synopsis-actions">
+                            <button type="button" class="btn-report" id="btnReport">
+                                <i class="ph ph-flag"></i> Relatar um problema com este livro
+                            </button>
+
+                            <button type="button" class="btn-toggle-desc" id="btnToggleDesc" aria-expanded="false">
+                                <span>Ver descrição completa</span>
+                                <i class="ph ph-caret-down"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Barra de Informações Técnicas -->
+                    <div class="specs-bar">
+                        <div class="spec-item">
+                            <i class="ph ph-shield-check"></i>
+                            <div class="spec-info">
+                                <span class="spec-label">Licença</span>
+                                <span class="spec-value free-highlight">Gratuita</span>
+                            </div>
+                        </div>
+
+                        <div class="spec-item">
+                            <i class="ph ph-globe"></i>
+                            <div class="spec-info">
+                                <span class="spec-label">Idioma</span>
+                                <span class="spec-value">Português</span>
+                            </div>
+                        </div>
+
+                        <div class="spec-item">
+                            <i class="ph ph-bank"></i>
+                            <div class="spec-info">
+                                <span class="spec-label">Acervo</span>
+                                <span class="spec-value">Estante Aberta</span>
+                            </div>
+                        </div>
+
+                        <div class="spec-item">
+                            <i class="ph ph-file-pdf"></i>
+                            <div class="spec-info">
+                                <span class="spec-label">Tamanho do arquivo</span>
+                                <span class="spec-value">1,76 MB</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- COLUNA 3: CAIXA DE DOWNLOAD E AÇÕES -->
+                <aside class="book-actions-card">
+                    <a 
+                        href="PDFs/Iracema.pdf" 
+                        download="Iracema.pdf" 
+                        class="action-btn btn-download-pdf"
+                        id="btnDownloadPdf"
+                    >
+                        <i class="ph ph-download-simple"></i>
+                        <span>Baixar livro (PDF)</span>
+                    </a>
+
+                    <div class="action-divider">ou</div>
+
+                    <a 
+                        href="PDFs/Iracema.pdf" 
+                        target="_blank" 
+                        rel="noopener noreferrer" 
+                        class="action-btn btn-read-online"
+                    >
+                        <i class="ph ph-book-open-text"></i>
+                        <span>Leia online</span>
+                    </a>
+
+                    <div class="action-divider">ou</div>
+
+                    <button type="button" class="action-btn btn-secondary-outline" id="btnAudiobook">
+                        <i class="ph ph-headphones"></i>
+                        <span>Ouvir audiobook</span>
+                    </button>
+                    <p class="download-hint">
+                        <i class="ph ph-check-circle"></i> Download seguro e 100% gratuito
+                    </p>
+                </aside>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER PADRÃO DO ESTANTE ABERTA -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="logo-container">
+                <img src="logo.png" alt="Logo Estante Aberta" class="custom-logo" style="height: 40px; width: auto;" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                <i class="ph ph-book-open" style="display: none;"></i>
+                <div class="logo-text">
+                    <h1>Estante Aberta</h1>
+                    <span>Livros para todos</span>
+                </div>
+            </div>
+
+            <div class="footer-slogan">
+                <p>A leitura transforma realidades.</p>
+            </div>
+
+            <div class="footer-links">
+                <nav class="footer-nav">
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="sobre.html">Sobre e contato</a></li>
+                        
+                    </ul>
+                </nav>
+
+                <div class="social-icons">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="https://wa.me/5511989551464?text=Ol%C3%A1%21%20Vim%20pelo%20site%20Estante%20Aberta%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20projeto." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL PARA RELATAR PROBLEMA -->
+    <div class="custom-modal-backdrop" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
+        <div class="custom-modal">
+            <div class="custom-modal-header">
+                <h3 id="reportModalTitle">Relatar um problema</h3>
+                <button type="button" class="btn-close-modal" id="closeReportModal" aria-label="Fechar">
+                    <i class="ph ph-x"></i>
+                </button>
+            </div>
+            <p>Encontrou algum erro no arquivo PDF, capa ou informações deste livro? Conte para nós:</p>
+            <form id="reportForm">
+                <textarea id="reportText" placeholder="Descreva brevemente o problema encontrado..." required></textarea>
+                <div class="modal-footer-btns">
+                    <button type="button" class="btn-modal-cancel" id="cancelReportModal">Cancelar</button>
+                    <button type="submit" class="btn-modal-submit">Enviar relato</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL DE PERGUNTAS FREQUENTES -->
+    <div class="custom-modal-backdrop" id="faqModal" role="dialog" aria-modal="true" aria-labelledby="faqModalTitle">
+        <div class="custom-modal">
+            <div class="custom-modal-header">
+                <h3 id="faqModalTitle">Perguntas frequentes</h3>
+                <button type="button" class="btn-close-modal" id="closeFaqModal" aria-label="Fechar">
+                    <i class="ph ph-x"></i>
+                </button>
+            </div>
+            <p><strong>Como abrir o arquivo PDF?</strong><br>Basta clicar em "Baixar livro (PDF)". O arquivo pode ser aberto no celular, computador, tablet ou leitor digital (Kindle/Kobo).</p>
+            <p><strong>Os livros são realmente gratuitos?</strong><br>Sim! Todo o acervo do Estante Aberta é disponibilizado gratuitamente para incentivar a leitura.</p>
+            <div class="modal-footer-btns">
+                <button type="button" class="btn-modal-submit" id="okFaqModal">Entendi</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- NOTIFICAÇÃO FLUTUANTE (TOAST) -->
+    <div class="toast-notification" id="toast" role="status" aria-live="polite">
+        <i class="ph ph-info" id="toastIcon"></i>
+        <span id="toastMessage">Mensagem</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

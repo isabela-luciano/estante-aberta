@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Completo - Estante Aberta</title>
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="estiloEstante.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <a href="index.html" class="logo-container">
+            <img src="logo.png" alt="Logo Estante Aberta" class="custom-logo" style="height: 40px; width: auto;">
+            <div class="logo-text">
+                <h1>Estante Aberta</h1>
+                <span>Livros para todos</span>
+            </div>
+        </a>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="sobre.html">Sobre e contato</a></li>
+                
+            </ul>
+        </nav>
+
+        <div class="user-actions">
+            <div class="search-bar-mini">
+                <i class="ph ph-magnifying-glass"></i>
+                <input type="text" placeholder="Buscar livros...">
+            </div>
+            <div class="auth-buttons">
+                <a href="entrar.html" class="btn-login"><i class="ph ph-user"></i> Entrar</a>
+                <a href="cadastrar.html" class="btn-register">Cadastrar</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="categories-section" style="padding-top: 3rem;">
+            <div class="section-header" style="max-width: 1200px; margin: 0 auto 2rem auto;">
+                <div>
+                    <a href="index.html" style="color: #666; font-size: 0.9rem; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+                        <i class="ph ph-arrow-left"></i> Voltar para o Início
+                    </a>
+                    <h2>Catálogo Geral</h2>
+                </div>
+            </div>
+
+            <div class="categories-container">
+                <a href="Literatura.html" class="category-card bg-literatura">
+                    <i class="ph ph-book-open main-icon"></i>
+                    <div class="category-info">
+                        <h3>Literatura</h3>
+                        <i class="ph ph-arrow-right"></i>
+                    </div>
+                </a>
+
+                <a href="Educação.html" class="category-card bg-educacao">
+                    <i class="ph ph-graduation-cap main-icon"></i>
+                    <div class="category-info">
+                        <h3>Educação</h3>
+                        <i class="ph ph-arrow-right"></i>
+                    </div>
+                </a>
+
+                <a href="Artes_e_cultura.html" class="category-card bg-artes">
+                    <i class="ph ph-palette main-icon"></i>
+                    <div class="category-info">
+                        <h3>Artes e Cultura</h3>
+                        <i class="ph ph-arrow-right"></i>
+                    </div>
+                </a>
+
+                <a href="ciencias_e_tecnologia.html" class="category-card bg-ciencias">
+                    <i class="ph ph-atom main-icon"></i>
+                    <div class="category-info">
+                        <h3>Ciências e Tecnologia</h3>
+                        <i class="ph ph-arrow-right"></i>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="highlights-section">
+            <div class="section-header">
+                <h2>Acervo em Destaque</h2>
+            </div>
+
+            <div class="books-grid">
+                <article class="book-card">
+                    <div class="book-cover">
+                        <a href="paginaLiteratura.html">
+                            <img src="imagens/CapaDoLivroIracema.jpg" alt="Capa Do Livro Iracema">
+                        </a>
+                    </div>
+                    <div class="book-details">
+                        <h3>Iracema</h3>
+                        <p class="author">José de Alencar</p>
+                        <div class="book-bottom">
+                            <span class="tag">Romance Indianista</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroAmetamorfose.jpg" alt="Capa Do Livro A Metamorfose">
+                    </div>
+                    <div class="book-details">
+                        <h3>A Metamorfose</h3>
+                        <p class="author">Franz Kafka</p>
+                        <div class="book-bottom">
+                            <span class="tag">Literatura</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroOAlienista .jpg" alt="Capa do livro O Alienista">
+                    </div>
+                    <div class="book-details">
+                        <h3>O Alienista</h3>
+                        <p class="author">Machado de Assis</p>
+                        <div class="book-bottom">
+                            <span class="tag">Conto</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroRomeueJulieta.jpg" alt="Capa Do Livro Romeu e Julieta">
+                    </div>
+                    <div class="book-details">
+                        <h3>Romeu e Julieta</h3>
+                        <p class="author">William Shakespeare</p>
+                        <div class="book-bottom">
+                            <span class="tag">Peça de Teatro</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroOmulato.jpg" alt="Capa Do Livro O Mulato">
+                    </div>
+                    <div class="book-details">
+                        <h3>O Mulato</h3>
+                        <p class="author">Aluísio Azevedo</p>
+                        <div class="book-bottom">
+                            <span class="tag">Romance Naturalista</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="logo-container">
+                <img src="logo.png" alt="Logo Estante Aberta" class="custom-logo" style="height: 40px; width: auto;">
+                <div class="logo-text">
+                    <h1>Estante Aberta</h1>
+                    <span>Livros para todos</span>
+                </div>
+            </div>
+            <div class="footer-slogan">
+                <p>A leitura transforma realidades.</p>
+            </div>
+            <div class="footer-links">
+                <nav class="footer-nav">
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="sobre.html">Sobre e contato</a></li>
+                        
+                    </ul>
+                </nav>
+                <div class="social-icons">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="https://wa.me/5511989551464?text=Ol%C3%A1%21%20Vim%20pelo%20site%20Estante%20Aberta%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20projeto." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
