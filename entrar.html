@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrar - Estante Aberta</title>
+
+    <!-- Ícones: versão só com CSS (sem JavaScript) -->
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+    <link rel="stylesheet" href="estiloEstante.css">
+    <link rel="stylesheet" href="estiloAcesso.css">
+</head>
+<body class="aut-pagina">
+
+    <main class="aut-cartao">
+
+        <!-- Topo: imagem de fundo + marca (o logo leva de volta ao início) -->
+        <header class="aut-hero">
+            <a href="index.html" class="aut-marca" aria-label="Voltar para o início da Estante Aberta">
+                <img src="logo.png" alt="">
+                <span class="aut-nome">Estante Aberta</span>
+                <span class="aut-slogan">Livros para todos</span>
+            </a>
+        </header>
+
+        <!-- Abas: cada uma é um link para a outra página -->
+        <nav class="aut-abas" aria-label="Entrar ou cadastrar">
+            <a href="entrar.html" class="ativa" aria-current="page">login</a>
+            <a href="cadastrar.html">cadastro</a>
+        </nav>
+
+        <section class="aut-conteudo">
+            <h1 class="aut-titulo">Bem-vindo(a) de volta! Agradecemos por fazer parte dessa história!</h1>
+            <p class="aut-texto">Com o login realizado é possível baixar os livros em PDF!</p>
+
+            <!--
+                LOGIN SIMULADO: sem JavaScript e sem servidor, o HTML não consegue conferir e-mail e senha.
+                Por isso os campos NÃO têm o atributo "name": assim nada digitado (nem a senha) é enviado
+                ou aparece no endereço da página. O botão apenas leva à página inicial.
+                A regra real (baixar só com login) é demonstrada na simulação em Java.
+            -->
+            <form class="aut-form" action="index.html" method="get">
+                <label class="aut-campo">
+                    <i class="ph ph-envelope-simple"></i>
+                    <span class="rotulo">Insira o e-mail cadastrado:</span>
+                    <input type="email" required autocomplete="off">
+                </label>
+
+                <label class="aut-campo">
+                    <i class="ph ph-lock"></i>
+                    <span class="rotulo">Insira a senha cadastrada:</span>
+                    <input type="password" required autocomplete="off">
+                </label>
+
+                <button type="submit" class="aut-enviar">Entrar</button>
+            </form>
+
+            <a href="cadastrar.html" class="aut-troca">Não possui conta ainda? Realize o cadastro <u>aqui</u></a>
+        </section>
+
+        <footer class="aut-rodape">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+            <a href="https://wa.me/5511989551464?text=Ol%C3%A1%21%20Vim%20pelo%20site%20Estante%20Aberta%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20projeto." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+        </footer>
+
+    </main>
+
+</body>
+</html>

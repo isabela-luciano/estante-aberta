@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Literatura - Estante Aberta</title>
+
+    <!-- Ícones: versão só com CSS (sem JavaScript) -->
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+    <link rel="stylesheet" href="estiloEstante.css">
+    <link rel="stylesheet" href="estiloResponsivo.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <a href="index.html" class="logo-container">
+            <img src="logo.png" alt="Logo Estante Aberta" class="custom-logo" style="height: 40px; width: auto;">
+            <div class="logo-text">
+                <h1>Estante Aberta</h1>
+                <span>Livros para todos</span>
+            </div>
+        </a>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="sobre.html">Sobre e contato</a></li>
+            </ul>
+        </nav>
+
+        <div class="user-actions">
+            <div class="search-bar-mini">
+                <i class="ph ph-magnifying-glass"></i>
+                <input type="text" placeholder="Buscar livros...">
+            </div>
+            <div class="auth-buttons">
+                <a href="entrar.html" class="btn-login"><i class="ph ph-user"></i> Entrar</a>
+                <a href="cadastrar.html" class="btn-register">Cadastrar</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="highlights-section" style="padding-top: 4rem;">
+
+            <div class="section-header">
+                <div>
+                    <a href="index.html" style="color: #666; font-size: 0.9rem; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+                        <i class="ph ph-arrow-left"></i> Voltar para o Início
+                    </a>
+                    <h2>Categoria: Literatura</h2>
+                </div>
+                <!-- Barra de busca apenas visual (a busca fica como melhoria futura: exigiria JavaScript) -->
+                <div class="search-bar-mini" style="background: rgba(0,0,0,0.05); border: 1px solid rgba(0,0,0,0.1);">
+                    <i class="ph ph-magnifying-glass" style="color: #666;"></i>
+                    <input type="text" placeholder="Buscar em literatura..." style="color: #333;">
+                </div>
+            </div>
+
+            <div class="books-grid">
+
+                <!-- Livro 9 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <a href="livro-iracema.html">
+                            <img src="imagens/CapaDoLivroIracema.jpg" alt="Capa do livro Iracema" loading="lazy">
+                        </a>
+                    </div>
+                    <div class="book-details">
+                        <h3>Iracema</h3>
+                        <p class="author">José de Alencar</p>
+                        <div class="book-bottom">
+                            <span class="tag">Romance Indianista</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 10 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroOcortico.jpg" alt="Capa do livro O Cortiço" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>O Cortiço</h3>
+                        <p class="author">Aluísio Azevedo</p>
+                        <div class="book-bottom">
+                            <span class="tag">Clássico</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 11 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroOsonhodeumhomemridiculo.jpg" alt="Capa do livro O Sonho de um Homem Ridículo" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>O Sonho de um Homem Ridículo</h3>
+                        <p class="author">Fiódor Dostoiévski</p>
+                        <div class="book-bottom">
+                            <span class="tag">Clássico</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 12 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <a href="livro-a-metamorfose.html">
+                            <img src="imagens/CapaDoLivroAmetamorfose.jpg" alt="Capa do livro A Metamorfose" loading="lazy">
+                        </a>
+                    </div>
+                    <div class="book-details">
+                        <h3>A Metamorfose</h3>
+                        <p class="author">Franz Kafka</p>
+                        <div class="book-bottom">
+                            <span class="tag">Literatura</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 13 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroOmulato.jpg" alt="Capa do livro O Mulato" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>O Mulato</h3>
+                        <p class="author">Aluísio Azevedo</p>
+                        <div class="book-bottom">
+                            <span class="tag">Romance Naturalista</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 14 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroDomcasmuro.jpg" alt="Capa do livro Dom Casmurro" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Dom Casmurro</h3>
+                        <p class="author">Machado de Assis</p>
+                        <div class="book-bottom">
+                            <span class="tag">Romance</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 15 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroSenhora.jpg" alt="Capa do livro Senhora" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Senhora</h3>
+                        <p class="author">José de Alencar</p>
+                        <div class="book-bottom">
+                            <span class="tag">Romance</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 16 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroOpreseidenteNegro.jpg" alt="Capa do livro O Presidente Negro" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>O Presidente Negro</h3>
+                        <p class="author">Monteiro Lobato</p>
+                        <div class="book-bottom">
+                            <span class="tag">Romance</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 17 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroCaçadasdePedrinho.jpg" alt="Capa do livro Caçadas de Pedrinho" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Caçadas de Pedrinho</h3>
+                        <p class="author">Monteiro Lobato</p>
+                        <div class="book-bottom">
+                            <span class="tag">Literatura Infantojuvenil</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 18 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroNegrinha.jpg" alt="Capa do livro Negrinha" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Negrinha</h3>
+                        <p class="author">Monteiro Lobato</p>
+                        <div class="book-bottom">
+                            <span class="tag">Contos</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="logo-container">
+                <img src="logo.png" alt="Logo Estante Aberta" class="custom-logo" style="height: 40px; width: auto;">
+                <div class="logo-text">
+                    <h1>Estante Aberta</h1>
+                    <span>Livros para todos</span>
+                </div>
+            </div>
+            <div class="footer-slogan">
+                <p>A leitura transforma realidades.</p>
+            </div>
+            <div class="footer-links">
+                <nav class="footer-nav">
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="sobre.html">Sobre e contato</a></li>
+                    </ul>
+                </nav>
+                <div class="social-icons">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="https://wa.me/5511989551464?text=Ol%C3%A1%21%20Vim%20pelo%20site%20Estante%20Aberta%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20projeto." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

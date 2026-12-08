@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciências e Tecnologia - Estante Aberta</title>
+
+    <!-- Ícones: versão só com CSS (sem JavaScript) -->
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+    <link rel="stylesheet" href="estiloEstante.css">
+    <link rel="stylesheet" href="estiloResponsivo.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <a href="index.html" class="logo-container">
+            <img src="logo.png" alt="Logo Estante Aberta" class="custom-logo" style="height: 40px; width: auto;">
+            <div class="logo-text">
+                <h1>Estante Aberta</h1>
+                <span>Livros para todos</span>
+            </div>
+        </a>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="sobre.html">Sobre e contato</a></li>
+            </ul>
+        </nav>
+
+        <div class="user-actions">
+            <div class="search-bar-mini">
+                <i class="ph ph-magnifying-glass"></i>
+                <input type="text" placeholder="Buscar livros...">
+            </div>
+            <div class="auth-buttons">
+                <a href="entrar.html" class="btn-login"><i class="ph ph-user"></i> Entrar</a>
+                <a href="cadastrar.html" class="btn-register">Cadastrar</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="highlights-section" style="padding-top: 4rem;">
+
+            <div class="section-header">
+                <div>
+                    <a href="index.html" style="color: #666; font-size: 0.9rem; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+                        <i class="ph ph-arrow-left"></i> Voltar para o Início
+                    </a>
+                    <h2>Categoria: Ciências e Tecnologia</h2>
+                </div>
+                <!-- Barra de busca apenas visual (a busca fica como melhoria futura: exigiria JavaScript) -->
+                <div class="search-bar-mini" style="background: rgba(0,0,0,0.05); border: 1px solid rgba(0,0,0,0.1);">
+                    <i class="ph ph-magnifying-glass" style="color: #666;"></i>
+                    <input type="text" placeholder="Buscar em ciências e tecnologia..." style="color: #333;">
+                </div>
+            </div>
+
+            <div class="books-grid">
+
+                <!-- Livro 29 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <a href="livro-o-alienista.html">
+                            <img src="imagens/CapaDoLivroOAlienista.jpg" alt="Capa do livro O Alienista" loading="lazy">
+                        </a>
+                    </div>
+                    <div class="book-details">
+                        <h3>O Alienista</h3>
+                        <p class="author">Machado de Assis</p>
+                        <div class="book-bottom">
+                            <span class="tag">Conto</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 30 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroIhavenomouthandimustscream.jpg" alt="Capa do livro I Have No Mouth, and I Must Scream" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>I Have No Mouth, and I Must Scream</h3>
+                        <p class="author">Harlan Ellison</p>
+                        <div class="book-bottom">
+                            <span class="tag">Ficção Científica</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 31 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroAvoltaaoMundoemOitentadias.jpg" alt="Capa do livro A Volta ao Mundo em Oitenta Dias" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>A Volta ao Mundo em Oitenta Dias</h3>
+                        <p class="author">Júlio Verne</p>
+                        <div class="book-bottom">
+                            <span class="tag">Clássico</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 32 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroOespreitador.jpg" alt="Capa do livro O Espreitador" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>O Espreitador</h3>
+                        <p class="author">Felipe Castilho</p>
+                        <div class="book-bottom">
+                            <span class="tag">Ficção Científica</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 33 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroTecnologiaeInovação.jpg" alt="Capa do livro Tecnologia e Inovação" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Tecnologia e Inovação</h3>
+                        <p class="author">Miriam de Magdala</p>
+                        <div class="book-bottom">
+                            <span class="tag">Tecnologia</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 34 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroOBrincareaTecnologia.jpg" alt="Capa do livro O Brincar e a Tecnologia" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>O Brincar e a Tecnologia</h3>
+                        <p class="author">Edivaldo Vianna</p>
+                        <div class="book-bottom">
+                            <span class="tag">Tecnologia</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 35 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroArtedeViverBem.jpg" alt="Capa do livro Arte de Viver Bem" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Arte de Viver Bem</h3>
+                        <p class="author">Dr. Flávio Gikovate</p>
+                        <div class="book-bottom">
+                            <span class="tag">Psicologia</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 36 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroAutismoeAprendizagem.jpg" alt="Capa do livro Autismo e Aprendizagem" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Autismo e Aprendizagem</h3>
+                        <p class="author">Angelo Papim</p>
+                        <div class="book-bottom">
+                            <span class="tag">Livro Acadêmico</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 37 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroPoluiçãoLuminosa.jpg" alt="Capa do livro Poluição Luminosa" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Poluição Luminosa</h3>
+                        <p class="author">Matheus Barbosa</p>
+                        <div class="book-bottom">
+                            <span class="tag">Não Ficção</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 38 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroManual_PrimeirosSocorros.jpg" alt="Capa do livro Manual Primeiros Socorros para Pais e Filhos" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Manual Primeiros Socorros para Pais e Filhos</h3>
+                        <p class="author">Rute Agulhas</p>
+                        <div class="book-bottom">
+                            <span class="tag">Saúde e Prevenção</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="logo-container">
+                <img src="logo.png" alt="Logo Estante Aberta" class="custom-logo" style="height: 40px; width: auto;">
+                <div class="logo-text">
+                    <h1>Estante Aberta</h1>
+                    <span>Livros para todos</span>
+                </div>
+            </div>
+            <div class="footer-slogan">
+                <p>A leitura transforma realidades.</p>
+            </div>
+            <div class="footer-links">
+                <nav class="footer-nav">
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="sobre.html">Sobre e contato</a></li>
+                    </ul>
+                </nav>
+                <div class="social-icons">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="https://wa.me/5511989551464?text=Ol%C3%A1%21%20Vim%20pelo%20site%20Estante%20Aberta%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20projeto." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artes e Cultura - Estante Aberta</title>
+
+    <!-- Ícones: versão só com CSS (sem JavaScript) -->
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+    <link rel="stylesheet" href="estiloEstante.css">
+    <link rel="stylesheet" href="estiloResponsivo.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <a href="index.html" class="logo-container">
+            <img src="logo.png" alt="Logo Estante Aberta" class="custom-logo" style="height: 40px; width: auto;">
+            <div class="logo-text">
+                <h1>Estante Aberta</h1>
+                <span>Livros para todos</span>
+            </div>
+        </a>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="sobre.html">Sobre e contato</a></li>
+            </ul>
+        </nav>
+
+        <div class="user-actions">
+            <div class="search-bar-mini">
+                <i class="ph ph-magnifying-glass"></i>
+                <input type="text" placeholder="Buscar livros...">
+            </div>
+            <div class="auth-buttons">
+                <a href="entrar.html" class="btn-login"><i class="ph ph-user"></i> Entrar</a>
+                <a href="cadastrar.html" class="btn-register">Cadastrar</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="highlights-section" style="padding-top: 4rem;">
+
+            <div class="section-header">
+                <div>
+                    <a href="index.html" style="color: #666; font-size: 0.9rem; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+                        <i class="ph ph-arrow-left"></i> Voltar para o Início
+                    </a>
+                    <h2>Categoria: Artes e Cultura</h2>
+                </div>
+                <!-- Barra de busca apenas visual (a busca fica como melhoria futura: exigiria JavaScript) -->
+                <div class="search-bar-mini" style="background: rgba(0,0,0,0.05); border: 1px solid rgba(0,0,0,0.1);">
+                    <i class="ph ph-magnifying-glass" style="color: #666;"></i>
+                    <input type="text" placeholder="Buscar em artes e cultura..." style="color: #333;">
+                </div>
+            </div>
+
+            <div class="books-grid">
+
+                <!-- Livro 19 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <a href="livro-romeu-e-julieta.html">
+                            <img src="imagens/CapaDoLivroRomeueJulieta.jpg" alt="Capa do livro Romeu e Julieta" loading="lazy">
+                        </a>
+                    </div>
+                    <div class="book-details">
+                        <h3>Romeu e Julieta</h3>
+                        <p class="author">William Shakespeare</p>
+                        <div class="book-bottom">
+                            <span class="tag">Peça de Teatro</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 20 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroAlicenoPaísdasMaravilhas.jpg" alt="Capa do livro Alice no País das Maravilhas" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Alice no País das Maravilhas</h3>
+                        <p class="author">Lewis Carroll</p>
+                        <div class="book-bottom">
+                            <span class="tag">Clássico</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 21 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroArteeCulturaProducao.jpg" alt="Capa do livro Arte e Cultura: Produção, Difusão e Reapropriação" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Arte e Cultura: Produção, Difusão e Reapropriação</h3>
+                        <p class="author">Ezequiel Martins Ferreira (Org.)</p>
+                        <div class="book-bottom">
+                            <span class="tag">Arte e Cultura</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 22 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroAArtedaGuerra.png" alt="Capa do livro A Arte da Guerra" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>A Arte da Guerra</h3>
+                        <p class="author">Sun Tzu</p>
+                        <div class="book-bottom">
+                            <span class="tag">Filosofia Oriental</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 23 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroEdiporei.png" alt="Capa do livro Édipo Rei" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Édipo Rei</h3>
+                        <p class="author">Sófocles</p>
+                        <div class="book-bottom">
+                            <span class="tag">Tragédia Grega</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 24 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroHistóriadaArte.png" alt="Capa do livro História da Arte" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>História da Arte</h3>
+                        <p class="author">Ana Cecília Soares</p>
+                        <div class="book-bottom">
+                            <span class="tag">História da Arte</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 25 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroATrajetóriadaEstética.png" alt="Capa do livro A Trajetória da Estética" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>A Trajetória da Estética</h3>
+                        <p class="author">Giovanni Reale e Dario Antiseri</p>
+                        <div class="book-bottom">
+                            <span class="tag">Estética e Filosofia</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 26 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroAntigone.png" alt="Capa do livro Antígona" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Antígona</h3>
+                        <p class="author">Sófocles</p>
+                        <div class="book-bottom">
+                            <span class="tag">Tragédia Grega</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 27 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroDidascalicon.png" alt="Capa do livro Didascalicon" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Didascalicon</h3>
+                        <p class="author">Hugo de São Vítor</p>
+                        <div class="book-bottom">
+                            <span class="tag">Filosofia</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 28 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroAArtedeLer.png" alt="Capa do livro A Arte de Ler" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>A Arte de Ler</h3>
+                        <p class="author">Émile Faguet</p>
+                        <div class="book-bottom">
+                            <span class="tag">Crítica Literária</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="logo-container">
+                <img src="logo.png" alt="Logo Estante Aberta" class="custom-logo" style="height: 40px; width: auto;">
+                <div class="logo-text">
+                    <h1>Estante Aberta</h1>
+                    <span>Livros para todos</span>
+                </div>
+            </div>
+            <div class="footer-slogan">
+                <p>A leitura transforma realidades.</p>
+            </div>
+            <div class="footer-links">
+                <nav class="footer-nav">
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="sobre.html">Sobre e contato</a></li>
+                    </ul>
+                </nav>
+                <div class="social-icons">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="https://wa.me/5511989551464?text=Ol%C3%A1%21%20Vim%20pelo%20site%20Estante%20Aberta%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20projeto." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,259 @@
+/* ==========================================================
+   estiloResponsivo.css
+   Faz o site se adaptar a celular, tablet e computador.
+   COMO USAR: carregar DEPOIS do estiloEstante.css em todas as páginas:
+       <link rel="stylesheet" href="estiloEstante.css">
+       <link rel="stylesheet" href="estiloResponsivo.css">
+   Só usa CSS (nenhum JavaScript).
+   Tamanhos de tela: computador acima de 1200px | notebook pequeno até 1200px |
+   tablet até 900px | celular grande até 700px | celular até 480px
+   ========================================================== */
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    overflow-x: hidden;   /* nunca deixa a página rolar para o lado */
+}
+
+img, video {
+    max-width: 100%;
+}
+
+/* ---------- movimento da capa ao passar o mouse (CSS puro, sem JavaScript) ---------- */
+.book-cover img {
+    transition: transform 0.3s ease;
+}
+
+.book-card:hover .book-cover img,
+.book-cover a:focus-visible img {
+    transform: translateY(-6px) scale(1.04);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .book-cover img {
+        transition: none;
+    }
+    .book-card:hover .book-cover img,
+    .book-cover a:focus-visible img {
+        transform: none;
+    }
+}
+
+/* ---------- grade de livros: quantidade de colunas por tamanho de tela ---------- */
+@media (max-width: 1200px) {
+    .books-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+        gap: 1.25rem !important;
+    }
+}
+
+@media (max-width: 900px) {
+    .books-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 700px) {
+    .books-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 1rem !important;
+    }
+}
+
+/* celular: um livro por linha, como no wireframe */
+@media (max-width: 480px) {
+    .books-grid {
+        grid-template-columns: minmax(0, 300px) !important;
+        justify-content: center;
+    }
+}
+
+/* título da página + busca quebram de linha quando não cabem */
+.section-header {
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+/* ---------- cabeçalho ---------- */
+@media (max-width: 1000px) {
+    /* linha 1: logo + Entrar/Cadastrar | linha 2: menu + busca */
+    .main-header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem 1rem;
+        padding: 0.75rem 1rem;
+    }
+
+    .user-actions {
+        display: contents;   /* solta a busca e os botões para o cabeçalho poder reorganizá-los */
+    }
+
+    .logo-container {
+        order: 1;
+    }
+
+    .auth-buttons {
+        order: 2;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin-left: auto;
+    }
+
+    /* quebra de linha forçada entre as duas linhas do cabeçalho */
+    .main-header::before {
+        content: "";
+        order: 3;
+        flex-basis: 100%;
+        height: 0;
+    }
+
+    .main-nav {
+        order: 4;
+        flex: 1 1 auto;
+    }
+
+    .main-nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem 1.25rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    .main-header .search-bar-mini {
+        order: 5;
+        flex: 0 1 220px;
+    }
+}
+
+@media (max-width: 640px) {
+    .main-nav {
+        flex-basis: 100%;
+    }
+
+    .main-header .search-bar-mini {
+        flex: 1 1 100%;
+    }
+
+    .logo-text h1 {
+        font-size: 1.15rem;
+    }
+}
+
+/* ---------- rodapé ---------- */
+@media (max-width: 900px) {
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.25rem;
+        text-align: center;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .footer-nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem 1.25rem;
+        padding: 0;
+        list-style: none;
+    }
+}
+
+/* ---------- espaçamentos gerais no celular ---------- */
+@media (max-width: 700px) {
+    .highlights-section {
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+    }
+}
+
+/* ==========================================================
+   PÁGINA INICIAL (index.html): topo, categorias
+   ========================================================== */
+
+/* tablet e celular: texto em cima, imagem embaixo */
+@media (max-width: 900px) {
+    .hero-section {
+        display: flex !important;
+        flex-direction: column;
+        gap: 2rem;
+        padding: 2rem 1rem !important;
+    }
+
+    .hero-content,
+    .hero-image {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-content h2 {
+        font-size: clamp(1.8rem, 6vw, 2.8rem);
+        line-height: 1.2;
+    }
+
+    .hero-search {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-search input {
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+
+    .hero-image {
+        max-width: 560px;
+        margin: 0 auto;
+    }
+
+    .hero-image img {
+        height: 280px !important;   /* sobrescreve o height: 350px escrito dentro da tag */
+    }
+
+    /* categorias: 2 por linha */
+    .categories-container {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 1rem !important;
+    }
+
+    .category-card {
+        width: 100% !important;
+        max-width: none !important;
+    }
+}
+
+/* celular: o texto decorativo da imagem sairia da tela */
+@media (max-width: 700px) {
+    .decorative-text {
+        display: none;
+    }
+
+    .hero-image img {
+        height: 220px !important;
+    }
+}
+
+/* celular pequeno: 1 categoria por linha */
+@media (max-width: 420px) {
+    .categories-container {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+}

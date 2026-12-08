@@ -1,0 +1,144 @@
+/* ==========================================================
+   estiloLivro.css
+   Página de informações do livro: categoria, título, autor,
+   "Sobre a obra" (sinopse) e botões de baixar e ler online.
+   Classes começam com "lv-". Só CSS, nenhum JavaScript.
+   ========================================================== */
+
+.lv-pagina {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem 4rem;
+}
+
+.lv-voltar {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+    color: #666;
+    font-size: 0.95rem;
+    text-decoration: none;
+}
+
+.lv-voltar:hover {
+    text-decoration: underline;
+}
+
+.lv-livro {
+    display: grid;
+    grid-template-columns: minmax(220px, 320px) 1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.lv-capa img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 12px 32px rgba(35, 44, 77, 0.25);
+}
+
+.lv-categoria {
+    margin: 0 0 0.5rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #6b1f2e;
+}
+
+.lv-titulo {
+    margin: 0 0 0.5rem;
+    font-size: 2.6rem;
+    line-height: 1.15;
+}
+
+.lv-autor {
+    margin: 0 0 2rem;
+    font-size: 1.1rem;
+    color: #444;
+}
+
+.lv-subtitulo {
+    margin: 0 0 0.75rem;
+    font-size: 1rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #6b1f2e;
+}
+
+.lv-sinopse {
+    max-width: 62ch;
+    margin: 0 0 2rem;
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+.lv-acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.lv-botao {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 0.9rem 1.6rem;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: #fff;
+}
+
+.lv-botao-principal {
+    background: #6b1f2e;
+}
+
+.lv-botao-secundario {
+    background: #232c4d;
+}
+
+.lv-botao:hover {
+    filter: brightness(1.2);
+}
+
+.lv-botao:focus-visible {
+    outline: 3px solid #232c4d;
+    outline-offset: 3px;
+}
+
+/* tablet e celular: capa em cima, texto embaixo */
+@media (max-width: 800px) {
+    .lv-pagina {
+        padding: 1.5rem 1rem 3rem;
+    }
+
+    .lv-livro {
+        grid-template-columns: 1fr;
+        gap: 1.75rem;
+    }
+
+    .lv-capa {
+        max-width: 260px;
+        margin: 0 auto;
+    }
+
+    .lv-titulo {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 520px) {
+    .lv-acoes {
+        flex-direction: column;
+    }
+
+    .lv-botao {
+        width: 100%;
+    }
+}

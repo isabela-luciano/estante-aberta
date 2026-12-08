@@ -3,9 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Catálogo Completo - Estante Aberta</title>
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <title>Catálogo - Estante Aberta</title>
+
+    <!-- Ícones: versão só com CSS (sem JavaScript) -->
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
     <link rel="stylesheet" href="estiloEstante.css">
+    <link rel="stylesheet" href="estiloResponsivo.css">
 </head>
 <body>
 
@@ -23,7 +26,6 @@
                 <li><a href="index.html">Início</a></li>
                 <li><a href="catalogo.html">Catálogo</a></li>
                 <li><a href="sobre.html">Sobre e contato</a></li>
-                
             </ul>
         </nav>
 
@@ -40,75 +42,188 @@
     </header>
 
     <main>
-        <section class="categories-section" style="padding-top: 3rem;">
-            <div class="section-header" style="max-width: 1200px; margin: 0 auto 2rem auto;">
+        <section class="highlights-section" style="padding-top: 4rem;">
+
+            <div class="section-header">
                 <div>
                     <a href="index.html" style="color: #666; font-size: 0.9rem; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
                         <i class="ph ph-arrow-left"></i> Voltar para o Início
                     </a>
-                    <h2>Catálogo Geral</h2>
+                    <h2>Catálogo</h2>
+                </div>
+                <!-- Barra de busca apenas visual (a busca fica como melhoria futura: exigiria JavaScript) -->
+                <div class="search-bar-mini" style="background: rgba(0,0,0,0.05); border: 1px solid rgba(0,0,0,0.1);">
+                    <i class="ph ph-magnifying-glass" style="color: #666;"></i>
+                    <input type="text" placeholder="Buscar livros..." style="color: #333;">
                 </div>
             </div>
 
-            <div class="categories-container">
-                <a href="Literatura.html" class="category-card bg-literatura">
-                    <i class="ph ph-book-open main-icon"></i>
-                    <div class="category-info">
-                        <h3>Literatura</h3>
-                        <i class="ph ph-arrow-right"></i>
-                    </div>
-                </a>
-
-                <a href="Educação.html" class="category-card bg-educacao">
-                    <i class="ph ph-graduation-cap main-icon"></i>
-                    <div class="category-info">
-                        <h3>Educação</h3>
-                        <i class="ph ph-arrow-right"></i>
-                    </div>
-                </a>
-
-                <a href="Artes_e_cultura.html" class="category-card bg-artes">
-                    <i class="ph ph-palette main-icon"></i>
-                    <div class="category-info">
-                        <h3>Artes e Cultura</h3>
-                        <i class="ph ph-arrow-right"></i>
-                    </div>
-                </a>
-
-                <a href="ciencias_e_tecnologia.html" class="category-card bg-ciencias">
-                    <i class="ph ph-atom main-icon"></i>
-                    <div class="category-info">
-                        <h3>Ciências e Tecnologia</h3>
-                        <i class="ph ph-arrow-right"></i>
-                    </div>
-                </a>
-            </div>
-        </section>
-
-        <section class="highlights-section">
-            <div class="section-header">
-                <h2>Acervo em Destaque</h2>
-            </div>
-
             <div class="books-grid">
+
+                <!-- Livro 1 -->
                 <article class="book-card">
                     <div class="book-cover">
-                        <a href="paginaLiteratura.html">
-                            <img src="imagens/CapaDoLivroIracema.jpg" alt="Capa Do Livro Iracema">
+                        <a href="livro-a-revolucao-dos-bichos.html">
+                            <img src="imagens/CapaDoLivroArevolucaodosbichos.jpg" alt="Capa do livro A Revolução dos Bichos" loading="lazy">
+                        </a>
+                    </div>
+                    <div class="book-details">
+                        <h3>A Revolução dos Bichos</h3>
+                        <p class="author">George Orwell</p>
+                        <div class="book-bottom">
+                            <span class="tag">Educação</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 2 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroARepublica.jpg" alt="Capa do livro A República" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>A República</h3>
+                        <p class="author">Platão</p>
+                        <div class="book-bottom">
+                            <span class="tag">Educação</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 3 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroOcuponfalso.jpg" alt="Capa do livro O Cupom Falso" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>O Cupom Falso</h3>
+                        <p class="author">Liev Tolstói</p>
+                        <div class="book-bottom">
+                            <span class="tag">Educação</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 4 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroAsabedoriadopadreBrown.jpg" alt="Capa do livro A Sabedoria do Padre Brown" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>A Sabedoria do Padre Brown</h3>
+                        <p class="author">G. K. Chesterton</p>
+                        <div class="book-bottom">
+                            <span class="tag">Educação</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 5 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroFundamentacaoMetafisica.jpg" alt="Capa do livro Fundamentação da Metafísica dos Costumes (Edição Comentada)" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Fundamentação da Metafísica dos Costumes (Edição Comentada)</h3>
+                        <p class="author">Immanuel Kant</p>
+                        <div class="book-bottom">
+                            <span class="tag">Educação</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 6 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroSobreoFundamentodaMoral.jpg" alt="Capa do livro Sobre o Fundamento da Moral (Edição Comentada)" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Sobre o Fundamento da Moral (Edição Comentada)</h3>
+                        <p class="author">Arthur Schopenhauer</p>
+                        <div class="book-bottom">
+                            <span class="tag">Educação</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 7 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroOmundocomovontadeerepresentação.jpg" alt="Capa do livro O Mundo como Vontade e Representação" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>O Mundo como Vontade e Representação</h3>
+                        <p class="author">Arthur Schopenhauer</p>
+                        <div class="book-bottom">
+                            <span class="tag">Educação</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 8 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroCríticadaRazãoPura_ediçãocomentada.jpg" alt="Capa do livro Crítica da Razão Pura (Edição Comentada)" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Crítica da Razão Pura (Edição Comentada)</h3>
+                        <p class="author">Immanuel Kant</p>
+                        <div class="book-bottom">
+                            <span class="tag">Educação</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 9 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <a href="livro-iracema.html">
+                            <img src="imagens/CapaDoLivroIracema.jpg" alt="Capa do livro Iracema" loading="lazy">
                         </a>
                     </div>
                     <div class="book-details">
                         <h3>Iracema</h3>
                         <p class="author">José de Alencar</p>
                         <div class="book-bottom">
-                            <span class="tag">Romance Indianista</span>
+                            <span class="tag">Literatura</span>
                         </div>
                     </div>
                 </article>
 
+                <!-- Livro 10 -->
                 <article class="book-card">
                     <div class="book-cover">
-                        <img src="imagens/CapaDoLivroAmetamorfose.jpg" alt="Capa Do Livro A Metamorfose">
+                        <img src="imagens/CapaDoLivroOcortico.jpg" alt="Capa do livro O Cortiço" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>O Cortiço</h3>
+                        <p class="author">Aluísio Azevedo</p>
+                        <div class="book-bottom">
+                            <span class="tag">Literatura</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 11 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroOsonhodeumhomemridiculo.jpg" alt="Capa do livro O Sonho de um Homem Ridículo" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>O Sonho de um Homem Ridículo</h3>
+                        <p class="author">Fiódor Dostoiévski</p>
+                        <div class="book-bottom">
+                            <span class="tag">Literatura</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 12 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <a href="livro-a-metamorfose.html">
+                            <img src="imagens/CapaDoLivroAmetamorfose.jpg" alt="Capa do livro A Metamorfose" loading="lazy">
+                        </a>
                     </div>
                     <div class="book-details">
                         <h3>A Metamorfose</h3>
@@ -119,44 +234,374 @@
                     </div>
                 </article>
 
+                <!-- Livro 13 -->
                 <article class="book-card">
                     <div class="book-cover">
-                        <img src="imagens/CapaDoLivroOAlienista .jpg" alt="Capa do livro O Alienista">
-                    </div>
-                    <div class="book-details">
-                        <h3>O Alienista</h3>
-                        <p class="author">Machado de Assis</p>
-                        <div class="book-bottom">
-                            <span class="tag">Conto</span>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="book-card">
-                    <div class="book-cover">
-                        <img src="imagens/CapaDoLivroRomeueJulieta.jpg" alt="Capa Do Livro Romeu e Julieta">
-                    </div>
-                    <div class="book-details">
-                        <h3>Romeu e Julieta</h3>
-                        <p class="author">William Shakespeare</p>
-                        <div class="book-bottom">
-                            <span class="tag">Peça de Teatro</span>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="book-card">
-                    <div class="book-cover">
-                        <img src="imagens/CapaDoLivroOmulato.jpg" alt="Capa Do Livro O Mulato">
+                        <img src="imagens/CapaDoLivroOmulato.jpg" alt="Capa do livro O Mulato" loading="lazy">
                     </div>
                     <div class="book-details">
                         <h3>O Mulato</h3>
                         <p class="author">Aluísio Azevedo</p>
                         <div class="book-bottom">
-                            <span class="tag">Romance Naturalista</span>
+                            <span class="tag">Literatura</span>
                         </div>
                     </div>
                 </article>
+
+                <!-- Livro 14 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroDomcasmuro.jpg" alt="Capa do livro Dom Casmurro" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Dom Casmurro</h3>
+                        <p class="author">Machado de Assis</p>
+                        <div class="book-bottom">
+                            <span class="tag">Literatura</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 15 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroSenhora.jpg" alt="Capa do livro Senhora" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Senhora</h3>
+                        <p class="author">José de Alencar</p>
+                        <div class="book-bottom">
+                            <span class="tag">Literatura</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 16 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroOpreseidenteNegro.jpg" alt="Capa do livro O Presidente Negro" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>O Presidente Negro</h3>
+                        <p class="author">Monteiro Lobato</p>
+                        <div class="book-bottom">
+                            <span class="tag">Literatura</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 17 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroCaçadasdePedrinho.jpg" alt="Capa do livro Caçadas de Pedrinho" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Caçadas de Pedrinho</h3>
+                        <p class="author">Monteiro Lobato</p>
+                        <div class="book-bottom">
+                            <span class="tag">Literatura</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 18 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroNegrinha.jpg" alt="Capa do livro Negrinha" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Negrinha</h3>
+                        <p class="author">Monteiro Lobato</p>
+                        <div class="book-bottom">
+                            <span class="tag">Literatura</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 19 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <a href="livro-romeu-e-julieta.html">
+                            <img src="imagens/CapaDoLivroRomeueJulieta.jpg" alt="Capa do livro Romeu e Julieta" loading="lazy">
+                        </a>
+                    </div>
+                    <div class="book-details">
+                        <h3>Romeu e Julieta</h3>
+                        <p class="author">William Shakespeare</p>
+                        <div class="book-bottom">
+                            <span class="tag">Artes e Cultura</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 20 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroAlicenoPaísdasMaravilhas.jpg" alt="Capa do livro Alice no País das Maravilhas" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Alice no País das Maravilhas</h3>
+                        <p class="author">Lewis Carroll</p>
+                        <div class="book-bottom">
+                            <span class="tag">Artes e Cultura</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 21 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroArteeCulturaProducao.jpg" alt="Capa do livro Arte e Cultura: Produção, Difusão e Reapropriação" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Arte e Cultura: Produção, Difusão e Reapropriação</h3>
+                        <p class="author">Ezequiel Martins Ferreira (Org.)</p>
+                        <div class="book-bottom">
+                            <span class="tag">Artes e Cultura</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 22 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroAArtedaGuerra.png" alt="Capa do livro A Arte da Guerra" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>A Arte da Guerra</h3>
+                        <p class="author">Sun Tzu</p>
+                        <div class="book-bottom">
+                            <span class="tag">Artes e Cultura</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 23 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroEdiporei.png" alt="Capa do livro Édipo Rei" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Édipo Rei</h3>
+                        <p class="author">Sófocles</p>
+                        <div class="book-bottom">
+                            <span class="tag">Artes e Cultura</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 24 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroHistóriadaArte.png" alt="Capa do livro História da Arte" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>História da Arte</h3>
+                        <p class="author">Ana Cecília Soares</p>
+                        <div class="book-bottom">
+                            <span class="tag">Artes e Cultura</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 25 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroATrajetóriadaEstética.png" alt="Capa do livro A Trajetória da Estética" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>A Trajetória da Estética</h3>
+                        <p class="author">Giovanni Reale e Dario Antiseri</p>
+                        <div class="book-bottom">
+                            <span class="tag">Artes e Cultura</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 26 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroAntigone.png" alt="Capa do livro Antígona" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Antígona</h3>
+                        <p class="author">Sófocles</p>
+                        <div class="book-bottom">
+                            <span class="tag">Artes e Cultura</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 27 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroDidascalicon.png" alt="Capa do livro Didascalicon" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Didascalicon</h3>
+                        <p class="author">Hugo de São Vítor</p>
+                        <div class="book-bottom">
+                            <span class="tag">Artes e Cultura</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 28 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroAArtedeLer.png" alt="Capa do livro A Arte de Ler" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>A Arte de Ler</h3>
+                        <p class="author">Émile Faguet</p>
+                        <div class="book-bottom">
+                            <span class="tag">Artes e Cultura</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 29 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <a href="livro-o-alienista.html">
+                            <img src="imagens/CapaDoLivroOAlienista.jpg" alt="Capa do livro O Alienista" loading="lazy">
+                        </a>
+                    </div>
+                    <div class="book-details">
+                        <h3>O Alienista</h3>
+                        <p class="author">Machado de Assis</p>
+                        <div class="book-bottom">
+                            <span class="tag">Ciências e Tecnologia</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 30 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroIhavenomouthandimustscream.jpg" alt="Capa do livro I Have No Mouth, and I Must Scream" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>I Have No Mouth, and I Must Scream</h3>
+                        <p class="author">Harlan Ellison</p>
+                        <div class="book-bottom">
+                            <span class="tag">Ciências e Tecnologia</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 31 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroAvoltaaoMundoemOitentadias.jpg" alt="Capa do livro A Volta ao Mundo em Oitenta Dias" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>A Volta ao Mundo em Oitenta Dias</h3>
+                        <p class="author">Júlio Verne</p>
+                        <div class="book-bottom">
+                            <span class="tag">Ciências e Tecnologia</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 32 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroOespreitador.jpg" alt="Capa do livro O Espreitador" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>O Espreitador</h3>
+                        <p class="author">Felipe Castilho</p>
+                        <div class="book-bottom">
+                            <span class="tag">Ciências e Tecnologia</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 33 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroTecnologiaeInovação.jpg" alt="Capa do livro Tecnologia e Inovação" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Tecnologia e Inovação</h3>
+                        <p class="author">Miriam de Magdala</p>
+                        <div class="book-bottom">
+                            <span class="tag">Ciências e Tecnologia</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 34 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroOBrincareaTecnologia.jpg" alt="Capa do livro O Brincar e a Tecnologia" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>O Brincar e a Tecnologia</h3>
+                        <p class="author">Edivaldo Vianna</p>
+                        <div class="book-bottom">
+                            <span class="tag">Ciências e Tecnologia</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 35 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroArtedeViverBem.jpg" alt="Capa do livro Arte de Viver Bem" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Arte de Viver Bem</h3>
+                        <p class="author">Dr. Flávio Gikovate</p>
+                        <div class="book-bottom">
+                            <span class="tag">Ciências e Tecnologia</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 36 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroAutismoeAprendizagem.jpg" alt="Capa do livro Autismo e Aprendizagem" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Autismo e Aprendizagem</h3>
+                        <p class="author">Angelo Papim</p>
+                        <div class="book-bottom">
+                            <span class="tag">Ciências e Tecnologia</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 37 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroPoluiçãoLuminosa.jpg" alt="Capa do livro Poluição Luminosa" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Poluição Luminosa</h3>
+                        <p class="author">Matheus Barbosa</p>
+                        <div class="book-bottom">
+                            <span class="tag">Ciências e Tecnologia</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Livro 38 -->
+                <article class="book-card">
+                    <div class="book-cover">
+                        <img src="imagens/CapaDoLivroManual_PrimeirosSocorros.jpg" alt="Capa do livro Manual Primeiros Socorros para Pais e Filhos" loading="lazy">
+                    </div>
+                    <div class="book-details">
+                        <h3>Manual Primeiros Socorros para Pais e Filhos</h3>
+                        <p class="author">Rute Agulhas</p>
+                        <div class="book-bottom">
+                            <span class="tag">Ciências e Tecnologia</span>
+                        </div>
+                    </div>
+                </article>
+
             </div>
         </section>
     </main>
@@ -179,7 +624,6 @@
                         <li><a href="index.html">Início</a></li>
                         <li><a href="catalogo.html">Catálogo</a></li>
                         <li><a href="sobre.html">Sobre e contato</a></li>
-                        
                     </ul>
                 </nav>
                 <div class="social-icons">

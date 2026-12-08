@@ -5,11 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Estante Aberta - Livros para todos</title>
     
-    <!-- Biblioteca de Ícones (Phosphor Icons) -->
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Ícones: versão só com CSS (sem JavaScript) -->
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
     
-    <!-- Link para o seu arquivo CSS externo -->
     <link rel="stylesheet" href="estiloEstante.css">
+    <link rel="stylesheet" href="estiloResponsivo.css">
 </head>
 <body>
 
@@ -28,7 +28,6 @@
                 <li><a href="index.html">Início</a></li>
                 <li><a href="catalogo.html">Catálogo</a></li>
                 <li><a href="sobre.html">Sobre e contato</a></li>
-                
             </ul>
         </nav>
 
@@ -51,6 +50,7 @@
                 <h2>Grandes histórias estão mais próximas do que você imagina.</h2>
                 <p>O Estante Aberta é um acervo digital de livros que conecta pessoas, ideias e novos mundos. Aqui, a leitura é um direito de todos.</p>
                 
+                <!-- Barra de busca apenas visual (a busca fica como melhoria futura: exigiria JavaScript) -->
                 <div class="hero-search">
                     <i class="ph ph-magnifying-glass"></i>
                     <input type="text" placeholder="Buscar por título, autor ou categoria...">
@@ -59,7 +59,7 @@
             </div>
 
             <div class="hero-image">
-                <img src="livros.png" alt="Pessoa lendo um livro" style="width: 100%; height: 350px; object-fit: cover; border-radius: 50% 50% 0 0; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <img src="livros.png" alt="Pilha de livros abertos" style="width: 100%; height: 350px; object-fit: cover; border-radius: 50% 50% 0 0; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
                 <div class="decorative-text">
                     Mais leitura,<br> mais possibilidades.
                 </div>
@@ -70,7 +70,7 @@
         <section class="categories-section">
             <div class="categories-container">
                 
-                <a href="Literatura.html" class="category-card bg-literatura">
+                <a href="categoria-literatura.html" class="category-card bg-literatura">
                     <i class="ph ph-book-open main-icon"></i>
                     <div class="category-info">
                         <h3>Literatura</h3>
@@ -78,7 +78,7 @@
                     </div>
                 </a>
 
-                <a href="Educação.html" class="category-card bg-educacao">
+                <a href="categoria-educacao.html" class="category-card bg-educacao">
                     <i class="ph ph-graduation-cap main-icon"></i>
                     <div class="category-info">
                         <h3>Educação</h3>
@@ -86,7 +86,7 @@
                     </div>
                 </a>
 
-                <a href="Artes_e_cultura.html" class="category-card bg-artes">
+                <a href="categoria-artes-cultura.html" class="category-card bg-artes">
                     <i class="ph ph-palette main-icon"></i>
                     <div class="category-info">
                         <h3>Artes e Cultura</h3>
@@ -94,7 +94,7 @@
                     </div>
                 </a>
 
-                <a href="ciencias_e_tecnologia.html" class="category-card bg-ciencias">
+                <a href="categoria-ciencias-tecnologia.html" class="category-card bg-ciencias">
                     <i class="ph ph-atom main-icon"></i>
                     <div class="category-info">
                         <h3>Ciências e Tecnologia</h3>
@@ -117,7 +117,9 @@
                 <!-- Livro 1 -->
                 <article class="book-card">
                     <div class="book-cover">
-                        <img src="imagens/CapaDoLivroAmetamorfose.jpg" alt="Capa do livro A Metamorfose">
+                        <a href="livro-a-metamorfose.html">
+                            <img src="imagens/CapaDoLivroAmetamorfose.jpg" alt="Capa do livro A Metamorfose">
+                        </a>
                     </div>
                     <div class="book-details">
                         <h3>A Metamorfose</h3>
@@ -132,13 +134,15 @@
                 <!-- Livro 2 -->
                 <article class="book-card">
                     <div class="book-cover">
-                        <img src="imagens/CapaDoLivroOAlienista .jpg" alt="Capa do livro O Alienista">
+                        <a href="livro-o-alienista.html">
+                            <img src="imagens/CapaDoLivroOAlienista.jpg" alt="Capa do livro O Alienista">
+                        </a>
                     </div>
                     <div class="book-details">
                         <h3>O Alienista</h3>
                         <p class="author">Machado de Assis</p>
                         <div class="book-bottom">
-                            <span class="tag">Conto</span>
+                            <span class="tag">Ciências e Tecnologia</span>
                             <i class="ph ph-arrow-right"></i>
                         </div>
                     </div>
@@ -147,13 +151,15 @@
                 <!-- Livro 3 -->
                 <article class="book-card">
                     <div class="book-cover">
-                        <img src="imagens/CapaDoLivroRomeueJulieta.jpg" alt="Capa Do Livro Romeu e Julieta">
+                        <a href="livro-romeu-e-julieta.html">
+                            <img src="imagens/CapaDoLivroRomeueJulieta.jpg" alt="Capa do livro Romeu e Julieta">
+                        </a>
                     </div>
                     <div class="book-details">
                         <h3>Romeu e Julieta</h3>
                         <p class="author">William Shakespeare</p>
                         <div class="book-bottom">
-                            <span class="tag">Peça de Teatro</span>
+                            <span class="tag">Artes e Cultura</span>
                             <i class="ph ph-arrow-right"></i>
                         </div>
                     </div>
@@ -162,13 +168,15 @@
                 <!-- Livro 4 -->
                 <article class="book-card">
                     <div class="book-cover">
-                        <img src="imagens/CapaDoLivroArevolucaodosbichos .jpg" alt="Capa Do Livro A revolução dos bichos">
+                        <a href="livro-a-revolucao-dos-bichos.html">
+                            <img src="imagens/CapaDoLivroArevolucaodosbichos.jpg" alt="Capa do livro A Revolução dos Bichos">
+                        </a>
                     </div>
                     <div class="book-details">
                         <h3>A Revolução dos Bichos</h3>
                         <p class="author">George Orwell</p>
                         <div class="book-bottom">
-                            <span class="tag">Fábula Política</span>
+                            <span class="tag">Educação</span>
                             <i class="ph ph-arrow-right"></i>
                         </div>
                     </div>
@@ -177,15 +185,15 @@
                 <!-- Livro 5 -->
                 <article class="book-card">
                     <div class="book-cover">
-                        <a href="paginaLiteratura.html">
-                            <img src="imagens/CapaDoLivroIracema.jpg" alt="Capa Do Livro Iracema">
+                        <a href="livro-iracema.html">
+                            <img src="imagens/CapaDoLivroIracema.jpg" alt="Capa do livro Iracema">
                         </a>
                     </div>
                     <div class="book-details">
                         <h3>Iracema</h3>
                         <p class="author">José de Alencar</p>
                         <div class="book-bottom">
-                            <span class="tag">Romance Indianista</span>
+                            <span class="tag">Literatura</span>
                             <i class="ph ph-arrow-right"></i>
                         </div>
                     </div>
@@ -217,7 +225,6 @@
                         <li><a href="index.html">Início</a></li>
                         <li><a href="catalogo.html">Catálogo</a></li>
                         <li><a href="sobre.html">Sobre e contato</a></li>
-                        
                     </ul>
                 </nav>
 

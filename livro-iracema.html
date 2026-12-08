@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iracema - Estante Aberta</title>
+
+    <!-- Ícones: versão só com CSS (sem JavaScript) -->
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+    <link rel="stylesheet" href="estiloEstante.css">
+    <link rel="stylesheet" href="estiloResponsivo.css">
+    <link rel="stylesheet" href="estiloLivro.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <a href="index.html" class="logo-container">
+            <img src="logo.png" alt="Logo Estante Aberta" class="custom-logo" style="height: 40px; width: auto;">
+            <div class="logo-text">
+                <h1>Estante Aberta</h1>
+                <span>Livros para todos</span>
+            </div>
+        </a>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="sobre.html">Sobre e contato</a></li>
+            </ul>
+        </nav>
+
+        <div class="user-actions">
+            <div class="search-bar-mini">
+                <i class="ph ph-magnifying-glass"></i>
+                <input type="text" placeholder="Buscar livros...">
+            </div>
+            <div class="auth-buttons">
+                <a href="entrar.html" class="btn-login"><i class="ph ph-user"></i> Entrar</a>
+                <a href="cadastrar.html" class="btn-register">Cadastrar</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="lv-pagina">
+
+        <a href="categoria-literatura.html" class="lv-voltar"><i class="ph ph-arrow-left"></i> Voltar para Literatura</a>
+
+        <article class="lv-livro">
+            <div class="lv-capa">
+                <img src="imagens/CapaDoLivroIracema.jpg" alt="Capa do livro Iracema">
+            </div>
+
+            <div class="lv-info">
+                <p class="lv-categoria">Literatura</p>
+                <h1 class="lv-titulo">Iracema</h1>
+                <p class="lv-autor">Autor: José de Alencar</p>
+
+                <h2 class="lv-subtitulo">Sobre a obra</h2>
+                <p class="lv-sinopse">Romance indianista publicado em 1865 que conta o amor entre Iracema, jovem indígena tabajara, e Martim, guerreiro português. A narrativa mostra o encontro entre culturas, os conflitos entre os povos indígenas e a chegada dos portugueses ao Ceará, misturando romance, história e poesia. É uma das principais obras do Romantismo brasileiro.</p>
+
+                <div class="lv-acoes">
+                    <!-- Baixar: o atributo "download" faz o navegador salvar o PDF -->
+                    <a href="PDFs/Iracema.pdf" class="lv-botao lv-botao-principal" download><i class="ph ph-download-simple"></i> Baixar livro (PDF)</a>
+                    <!-- Ler online: abre o mesmo PDF numa nova aba -->
+                    <a href="PDFs/Iracema.pdf" class="lv-botao lv-botao-secundario" target="_blank" rel="noopener"><i class="ph ph-book-open"></i> Ler online</a>
+                    <!--
+                        AUDIOBOOK (só nos livros que tiverem áudio): copie a linha abaixo, tire as marcas de comentário
+                        e troque o endereço pelo link real do áudio.
+                        <a href="ENDERECO-DO-AUDIO" class="lv-botao lv-botao-secundario" target="_blank" rel="noopener"><i class="ph ph-headphones"></i> Ouvir audiobook</a>
+                    -->
+                </div>
+            </div>
+        </article>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="logo-container">
+                <img src="logo.png" alt="Logo Estante Aberta" class="custom-logo" style="height: 40px; width: auto;">
+                <div class="logo-text">
+                    <h1>Estante Aberta</h1>
+                    <span>Livros para todos</span>
+                </div>
+            </div>
+            <div class="footer-slogan">
+                <p>A leitura transforma realidades.</p>
+            </div>
+            <div class="footer-links">
+                <nav class="footer-nav">
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="sobre.html">Sobre e contato</a></li>
+                    </ul>
+                </nav>
+                <div class="social-icons">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="https://wa.me/5511989551464?text=Ol%C3%A1%21%20Vim%20pelo%20site%20Estante%20Aberta%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20projeto." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fale conosco - Estante Aberta</title>
+
+    <!-- Ícones: versão só com CSS (sem JavaScript) -->
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+    <link rel="stylesheet" href="estiloEstante.css">
+    <link rel="stylesheet" href="estiloResponsivo.css">
+    <link rel="stylesheet" href="estiloFormularios.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <a href="index.html" class="logo-container">
+            <img src="logo.png" alt="Logo Estante Aberta" class="custom-logo" style="height: 40px; width: auto;">
+            <div class="logo-text">
+                <h1>Estante Aberta</h1>
+                <span>Livros para todos</span>
+            </div>
+        </a>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="sobre.html">Sobre e contato</a></li>
+            </ul>
+        </nav>
+
+        <div class="user-actions">
+            <div class="search-bar-mini">
+                <i class="ph ph-magnifying-glass"></i>
+                <input type="text" placeholder="Buscar livros...">
+            </div>
+            <div class="auth-buttons">
+                <a href="entrar.html" class="btn-login"><i class="ph ph-user"></i> Entrar</a>
+                <a href="cadastrar.html" class="btn-register">Cadastrar</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="fm-pagina fm-contato">
+
+        <a href="sobre.html" class="fm-voltar"><i class="ph ph-arrow-left"></i> Voltar para Sobre e contato</a>
+
+        <h2 class="fm-titulo">Fale conosco</h2>
+        <hr class="fm-divisor">
+
+        <div class="fm-form-box">
+
+            <!--
+                FORMULÁRIO COM FORMSUBMIT (formsubmit.co): serviço gratuito que recebe o formulário e envia
+                o conteúdo para o e-mail do projeto, sem JavaScript e sem servidor próprio.
+
+                COMO FUNCIONA:
+                - action: endereço do FormSubmit + e-mail que vai receber as mensagens
+                - method="POST": o navegador envia os dados escritos nos campos
+                - todo campo precisa ter o atributo "name", senão o FormSubmit não recebe o que foi digitado
+
+                PRIMEIRO USO: o primeiro envio faz o FormSubmit mandar um e-mail de ativação para
+                estante.aberta@gmail.com. É preciso abrir esse e-mail (olhe também o spam) e clicar em
+                "Activate Form". Faça isso antes da apresentação.
+            -->
+            <form class="fm-form" action="https://formsubmit.co/estante.aberta@gmail.com" method="POST" accept-charset="UTF-8">
+
+                <!-- Configurações do FormSubmit (campos escondidos) -->
+                <input type="hidden" name="_subject" value="Nova mensagem pelo site Estante Aberta">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="table">
+                <!-- Campo-armadilha contra robôs: pessoas não veem, robôs preenchem e o FormSubmit descarta -->
+                <input type="text" name="_honey" style="display: none;" tabindex="-1" autocomplete="off">
+
+                <!--
+                    OPCIONAL: página de agradecimento própria depois do envio.
+                    Precisa ser o endereço completo da página. Enquanto o site não estiver publicado,
+                    o FormSubmit mostra a página de agradecimento dele (em inglês), o que também funciona.
+                    Exemplo: <input type="hidden" name="_next" value="https://SEU-ENDERECO/obrigado.html">
+                -->
+
+                <label>
+                    Nome
+                    <input type="text" name="nome" required placeholder="Seu nome">
+                </label>
+
+                <label>
+                    E-mail
+                    <input type="email" name="email" required placeholder="seuemail@exemplo.com">
+                </label>
+
+                <!-- Assunto: lista de opções em que só uma pode ser escolhida (botões de rádio com o mesmo "name") -->
+                <fieldset class="fm-opcoes">
+                    <legend>Assunto</legend>
+                    <div class="fm-opcoes-lista">
+                        <label class="fm-opcao"><input type="radio" name="assunto" value="Recomendação de livro" required> Recomendação de livro</label>
+                        <label class="fm-opcao"><input type="radio" name="assunto" value="Reclamação"> Reclamação</label>
+                        <label class="fm-opcao"><input type="radio" name="assunto" value="Dúvida"> Dúvida</label>
+                        <label class="fm-opcao"><input type="radio" name="assunto" value="Outro assunto"> Outro assunto</label>
+                    </div>
+                </fieldset>
+
+                <label>
+                    Mensagem
+                    <textarea name="mensagem" rows="6" required placeholder="Escreva sua mensagem aqui..."></textarea>
+                </label>
+
+                <button type="submit" class="fm-botao">Enviar mensagem</button>
+            </form>
+
+            <p class="fm-nota">Sua mensagem chega direto ao e-mail do projeto. Responderemos o mais breve possível.</p>
+        </div>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="logo-container">
+                <img src="logo.png" alt="Logo Estante Aberta" class="custom-logo" style="height: 40px; width: auto;">
+                <div class="logo-text">
+                    <h1>Estante Aberta</h1>
+                    <span>Livros para todos</span>
+                </div>
+            </div>
+            <div class="footer-slogan">
+                <p>A leitura transforma realidades.</p>
+            </div>
+            <div class="footer-links">
+                <nav class="footer-nav">
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="sobre.html">Sobre e contato</a></li>
+                    </ul>
+                </nav>
+                <div class="social-icons">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="https://wa.me/5511989551464?text=Ol%C3%A1%21%20Vim%20pelo%20site%20Estante%20Aberta%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20projeto." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
